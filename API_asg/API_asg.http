@@ -1,0 +1,6 @@
+@API_asg_HostAddress = http://localhost:5267
+
+GET {{API_asg_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
